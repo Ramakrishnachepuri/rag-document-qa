@@ -1,0 +1,24 @@
+{"question": "How far behind real time are the curated tables allowed to be?", "source": "orbit-pipeline-runbook.md", "answer_contains": "45 minutes"}
+{"question": "When does the primary on-call rotation for the ingestion pipeline hand over?", "source": "orbit-pipeline-runbook.md", "answer_contains": "every Tuesday"}
+{"question": "Why shouldn't I backfill today's data?", "source": "orbit-pipeline-runbook.md", "answer_contains": "Never backfill the current day"}
+{"question": "What does a high deduplication rate usually mean?", "source": "orbit-pipeline-runbook.md", "answer_contains": "retrying uploads"}
+{"question": "What should I do first when RefineryLagHigh fires?", "source": "orbit-pipeline-runbook.md", "answer_contains": "oversized file"}
+{"question": "How do I fix a batch rejected because a producer added an unregistered field?", "source": "orbit-pipeline-runbook.md", "answer_contains": "schema registry"}
+{"question": "When are customer-facing teams told about pipeline delays?", "source": "orbit-pipeline-runbook.md", "answer_contains": "three hours behind"}
+{"question": "Why is the dot product the same as cosine similarity for embeddings?", "source": "vector-search-primer.md", "answer_contains": "unit length"}
+{"question": "How does an HNSW search find neighbours?", "source": "vector-search-primer.md", "answer_contains": "layered graph"}
+{"question": "Why does dense retrieval do badly on error codes and product names?", "source": "vector-search-primer.md", "answer_contains": "little semantic signal"}
+{"question": "What value is typically used for the constant in reciprocal rank fusion?", "source": "vector-search-primer.md", "answer_contains": "set to 60"}
+{"question": "Why isn't a cross-encoder run over the entire corpus?", "source": "vector-search-primer.md", "answer_contains": "too slow"}
+{"question": "How many dimensions do small sentence embedding models typically have?", "source": "vector-search-primer.md", "answer_contains": "384 dimensions"}
+{"question": "How many days a week can staff work from home?", "source": "remote-work-policy.md", "answer_contains": "three days per week"}
+{"question": "What are the core collaboration hours?", "source": "remote-work-policy.md", "answer_contains": "10:00 to 15:00"}
+{"question": "How much money do employees get to set up a home office?", "source": "remote-work-policy.md", "answer_contains": "750 US dollars"}
+{"question": "How long do I have to return my laptop after leaving the company?", "source": "remote-work-policy.md", "answer_contains": "10 business days"}
+{"question": "Is my home internet bill reimbursed?", "source": "remote-work-policy.md", "answer_contains": "50 US dollars per month"}
+{"question": "What is required when working from a coffee shop?", "source": "remote-work-policy.md", "answer_contains": "VPN"}
+{"question": "What caused the checkout outage?", "source": "postmortem-cache-outage.md", "answer_contains": "expired TLS certificate"}
+{"question": "How long did customers see checkout errors?", "source": "postmortem-cache-outage.md", "answer_contains": "47 minutes"}
+{"question": "Why did rolling back the release not fix the incident?", "source": "postmortem-cache-outage.md", "answer_contains": "suspected a bad deployment"}
+{"question": "Why wasn't the session cache certificate renewed automatically?", "source": "postmortem-cache-outage.md", "answer_contains": "issued manually"}
+{"question": "How early will the new alert warn about expiring certificates?", "source": "postmortem-cache-outage.md", "answer_contains": "21 days"}
