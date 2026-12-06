@@ -1,0 +1,30 @@
+services:
+  api:
+    build: .
+    image: rag-document-qa:latest
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      RAG_INDEX_DIR: /app/.index
+      RAG_DOCS_DIR: /app/data/sample_docs   # auto-ingest the demo corpus on first start
+    volumes:
+      - index:/app/.index
+      - hf-cache:/app/.cache/huggingface
+
+  ui:
+    image: rag-document-qa:latest
+    depends_on:
+      api:
+        condition: service_healthy
+    command: ["streamlit", "run", "app/streamlit_app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    environment:
+      RAG_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+
+volumes:
+  index:
+  hf-cache:
